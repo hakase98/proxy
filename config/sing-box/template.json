@@ -811,7 +811,10 @@
         "tag": "MyReject-dns",
         "rules": [
           {
-            "domain": "msmp.abchina.com.cn"
+            "domain": [
+              "msmp.abchina.com.cn",
+              "s-cdn.anthropic.com"
+            ]
           },
           {
             "domain_suffix": [
@@ -833,11 +836,14 @@
               "iads.unity3d.com",
               "estimatedeferbulk.com",
               "upc.zztfly.com",
+              "sift.com",
+              "siftscience.com",
               "immersivetranslate.com"
             ]
           },
           {
             "domain_keyword": [
+              "siftscience",
               "analytics-api",
               "datadoghq",
               "tmfmazu4"
@@ -1288,7 +1294,10 @@
         "tag": "MyReject",
         "rules": [
           {
-            "domain": "msmp.abchina.com.cn"
+            "domain": [
+              "msmp.abchina.com.cn",
+              "s-cdn.anthropic.com"
+            ]
           },
           {
             "domain_suffix": [
@@ -1310,11 +1319,14 @@
               "iads.unity3d.com",
               "estimatedeferbulk.com",
               "upc.zztfly.com",
+              "sift.com",
+              "siftscience.com",
               "immersivetranslate.com"
             ]
           },
           {
             "domain_keyword": [
+              "siftscience",
               "analytics-api",
               "datadoghq",
               "tmfmazu4"
@@ -1674,12 +1686,8 @@
               "claudemcpclient.com",
               "claudemcpcontent.com",
               "claudeusercontent.com",
-              "datadog.pool.ntp.org",
-              "sift.com"
+              "datadog.pool.ntp.org"
             ]
-          },
-          {
-            "domain_keyword": "siftscience"
           },
           {
             "ip_cidr": [

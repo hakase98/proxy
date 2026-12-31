@@ -18,11 +18,14 @@ rules:
       - iads.unity3d.com
       - estimatedeferbulk.com
       - upc.zztfly.com
-      # - siftscience.com
+      - sift.com
+      - siftscience.com
       - immersivetranslate.com
   - domain:
       - msmp.abchina.com.cn
+      - s-cdn.anthropic.com
   - domain_keyword:
+      - siftscience
       - analytics-api
       - datadoghq
       - tmfmazu4
